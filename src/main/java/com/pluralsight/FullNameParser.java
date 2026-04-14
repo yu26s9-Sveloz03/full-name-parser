@@ -27,12 +27,11 @@ public class FullNameParser {
             lastName = names[1];
         }
 
-        System.out.printf("First name: %s", firstName);
-        System.out.println();
+        System.out.printf("First name: %s\n", firstName);
         if (middleName.isEmpty()){
             System.out.println("Middle name: (none)");
         } else {
-            System.out.printf("Middle name: %s", middleName);
+            System.out.printf("Middle name: %s\n", middleName);
             System.out.println();
         }
         System.out.printf("Last name: %s", lastName);
